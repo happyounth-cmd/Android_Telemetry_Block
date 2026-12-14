@@ -21,4 +21,12 @@
 ||rtapplog.snssdk.com^
 ||rtlog.snssdk.com^
 ||rttgpsreport.map.qq.com^
+! 移动运营商遥测域名：fxltsbl.com 及子域名
+||fxltsbl.com^
+
+! 电信系统包上报地址：zzhc.vnet.cn 与 typdm.tydevice.com
+||zzhc.vnet.cn^
+||typdm.tydevice.com^
+
+! 联通 SystemHelper 上报
 ||dm.wo.com.cn^
